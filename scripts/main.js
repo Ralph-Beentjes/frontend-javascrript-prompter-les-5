@@ -72,3 +72,42 @@ const departments = {
 }
 
 console.log(departments);
+
+const userInput = prompt('Over welke afdeling wil je meer informatie? Kies uit: [marketing / sales / customer-service]');
+console.log(userInput);
+
+if (userInput === 'marketing'){
+    console.log(userInput + " is een leuke afdeling om te werken. Er werken op dit moment " + departments[userInput].numberOfEmployees + " medewerkers.");
+} else if (userInput === 'sales'){
+    console.log(userInput + " is een leuke afdeling om te werken. Er werken op dit moment " + departments[userInput].numberOfEmployees + " medewerkers.");
+} else if (userInput === 'customer-service'){
+    console.log(userInput + " is een leuke afdeling om te werken. Er werken op dit moment " + departments[userInput].numberOfEmployees + " medewerkers.");
+} else (document.getElementById('error-message').textContent = "Ongeldige keuze. Probeer het opnieuw door de pagina te verversen.");
+
+const userInputFunction = prompt("Je koos " + userInput + ". Over welke functie wil je meer weten? Voer een getal tussen 0 en 3 in." + "\n" + "0: " + departments[userInput].jobs[0].title + "\n" + "1: " + departments[userInput].jobs[1].title + "\n" + "2: " + departments[userInput].jobs[2].title + "\n" + "3: " + departments[userInput].jobs[3].title);
+console.log(userInput);
+
+switch (userInputFunction){
+    case '0': console.log("Je koos " + departments[userInput].jobs[userInputFunction].title + ". Een uitdagende rol! " + departments[userInput].jobs[userInputFunction].description);
+        document.getElementById('role-title').textContent = departments[userInput].jobs[userInputFunction].title;
+        document.getElementById('department-description').textContent = departments[userInput].description;
+        document.getElementById('role-description').textContent = departments[userInput].jobs[userInputFunction].description;
+    break;
+    case '1': console.log("Je koos " + departments[userInput].jobs[userInputFunction].title + ". Een uitdagende rol! " + departments[userInput].jobs[userInputFunction].description);
+        document.getElementById('role-title').textContent = departments[userInput].jobs[userInputFunction].title;
+        document.getElementById('department-description').textContent = departments[userInput].description;
+        document.getElementById('role-description').textContent = departments[userInput].jobs[userInputFunction].description;
+        break;
+    case '2': console.log("Je koos " + departments[userInput].jobs[userInputFunction].title + ". Een uitdagende rol! " + departments[userInput].jobs[userInputFunction].description);
+        document.getElementById('role-title').textContent = departments[userInput].jobs[userInputFunction].title;
+        document.getElementById('department-description').textContent = departments[userInput].description;
+        document.getElementById('role-description').textContent = departments[userInput].jobs[userInputFunction].description;
+        break;
+    case '3': console.log("Je koos " + departments[userInput].jobs[userInputFunction].title + ". Een uitdagende rol! " + departments[userInput].jobs[userInputFunction].description);
+        document.getElementById('role-title').textContent = departments[userInput].jobs[userInputFunction].title;
+        document.getElementById('department-description').textContent = departments[userInput].description;
+        document.getElementById('role-description').textContent = departments[userInput].jobs[userInputFunction].description;
+        break;
+    default: console.log("Ongeldige keuze. Probeer het opnieuw door de pagina te verversen.");
+        document.getElementById('error-message').textContent = "Ongeldige keuze. Probeer het opnieuw door de pagina te verversen.";
+}
